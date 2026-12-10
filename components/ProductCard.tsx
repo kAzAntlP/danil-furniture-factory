@@ -6,26 +6,27 @@ type Props = {
     price: number;
     oldPrice: number;
     image: string;
+    id: number;
 }
 
-export default function ProductCard({ name, price, oldPrice, image }: Props) {
+export default function ProductCard({ name, price, oldPrice, image, id }: Props) {
     return (
         <div className="">
-            <div className="bg-white">
-                <div>
-                    <Image
+            <div className="bg-white mt-10">
+                <div className="mb-8">
+                    <Image      
                         src={image}
-                        alt=""
+                        alt="card"
                         width={300}
-                        height={300}
-                        className="max-w rounded-xl"
+                        height={400}
+                        className="w-[300px] h-[250px] object-cover rounded-xl"
                     />
                 </div>
                 <div>
                     <p className="text-2xl">{price.toLocaleString('ru-RU')} ₽ <span className="text-xs text-[#696969] line-through">{oldPrice} ₽ </span> </p>
                     <p>{name}</p>
                     <div className="flex gap-5 items-center mb-2">
-                        <Link href="./product" className="bg-[#F2720C] text-white rounded-lg pt-1 pl-4 pr-4 hover:opacity-70 transition-opacity">
+                        <Link href={`/product/${id}`} className="bg-[#F2720C] text-white rounded-lg pt-1 pl-4 pr-4 hover:opacity-70 transition-opacity">
                             <p>ПОДРОБНЕЕ</p>
                         </Link>
                     </div>

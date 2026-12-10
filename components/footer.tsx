@@ -1,10 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 
+// max-w-[1440px]
+
 export default function Footer() {
     return (
-        <div className="bg-[#F7F5F1] max-w-[1440px] w-full mx-auto mb-5 mt-4 p-1 rounded-xl items-center flex gap-4 justify-end font-fill p-3">
-                <div>
+        <div className="bg-[#F7F5F1] pr-125 w-full mx-auto mb-5 mt-4 p-1 rounded-xl items-center flex gap-4 justify-end font-fill p-3">
+                {/* <div>
                     <p>Наши сотсети</p>
                     <Image
                         src=""
@@ -13,7 +15,7 @@ export default function Footer() {
                         width={35}
                         className="rounded-xl"
                     />
-                </div>
+                </div> */}
                 <Link href="#" className="hover:opacity-60 transition-opacity">
                     <p>+7 923 671 85 11</p>
                 </Link>
