@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import Header from "../components/header";
+import Header from "../components/Header";
 import localFont from "next/font/local";
+import Footer from "../components/Footer";
 
 const fill = localFont({
   src: "./font/FilmotypeWand.ttf",
@@ -19,6 +20,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className={`${fill.variable} min-h-full flex flex-col`}>
         <Header />
         <main>{children}</main>
+        <Footer />
       </body>
     </html>
   );
