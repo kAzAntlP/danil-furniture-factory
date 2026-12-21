@@ -1,5 +1,4 @@
 
-
 export default function About () {
     return (
         <div className="max-w-[1440] mx-auto font-fill">

@@ -24,21 +24,21 @@ const product = [
     id: 2,
     name: "Кухня «Осло»",
     price: 299000,
-    oldPrice: 0,
+    oldPrice: 300000,
     image: "/modern-kitchen-interior-two.jpg"
   },
   {
     id: 3,
     name: "Шкаф «Сонома»",
     price: 42800,
-    oldPrice: 0,
+    oldPrice: 43800,
     image: "/modern-kitchen-interior-three.jpg"
   },
   {
     id: 4,
     name: "Стол «Лофт»",
     price: 21400,
-    oldPrice: 0,
+    oldPrice: 22400,
     image: "/modern-kitchen-interior-four.jpg"
   },
 
@@ -56,7 +56,7 @@ const sofa = [
     id: 6,
     name: "Стул «Милан»",
     price: 12400,
-    oldPrice: 0,
+    oldPrice: 13400,
     image: "/sofa-two.jpg"
   },
   {
@@ -70,7 +70,7 @@ const sofa = [
     id: 8,
     name: "Стул «Берген»",
     price: 6700,
-    oldPrice: 0,
+    oldPrice: 6800,
     image: "/sofa-four.jpg"
   },
 ]
@@ -80,7 +80,7 @@ const table = [
     id: 9,
     name: "Стол «Лофт»",
     price: 21400,
-    oldPrice: 0,
+    oldPrice: 22400,
     image: "/table-one.jpg"
   },
   {
@@ -94,7 +94,7 @@ const table = [
     id: 11,
     name: "Стол «Прованс»",
     price: 28900,
-    oldPrice: 0,
+    oldPrice: 29900,
     image: "/table-three.webp"
   },
   {
@@ -106,9 +106,71 @@ const table = [
   },
 ]
 
+const mix__one = [
+  {
+  id: 13,
+  name: "Комод «Сканди»",
+  price: 32500,
+  oldPrice: 0,
+  image: "/komod-scandi.jpg"
+  },
+  {
+    id: 14,
+    name: "Тумба «Лофт»",
+    price: 18900,
+    oldPrice: 0,
+    image: "/tumba-loft.jpg"
+  },
+  {
+    id: 15,
+    name: "Полка «Модерн»",
+    price: 12400,
+    oldPrice: 0,
+    image: "/polka-modern.jpg"
+  },
+  {
+    id: 16,
+    name: "Гардеробная «Классик»",
+    price: 89000,
+    oldPrice: 0,
+    image: "/garderobnaya-classic.jpg"
+  },
+]
+
+const mix__two = [
+  {
+  id: 17,
+  name: "Кухня «Прованс»",
+  price: 256000,
+  oldPrice: 289000,
+  image: "/kitchen-provans.jpg"
+  },
+  {
+    id: 18,
+    name: "Шкаф-купе «Милан»",
+    price: 54800,
+    oldPrice: 62000,
+    image: "/shkaf-milan.jpg"
+  },
+  {
+    id: 19,
+    name: "Обеденная группа «Вена»",
+    price: 67800,
+    oldPrice: 78000,
+    image: "/obedennaya-viena.jpg"
+  },
+  {
+    id: 20,
+    name: "Стеллаж «Берген»",
+    price: 24500,
+    oldPrice: 29800,
+    image: "/stellazh-bergen.jpg"
+  },
+]
+
 export default function Home() {
   return (
-    <section className="max-w-[1440px] mx-auto w-full font-fill mb-100">
+    <section className="max-w-[1440px] mx-auto w-full font-fill mb-10">
       <div className="bg-white w-full">
         <div className="max-w-6xl mx-auto">
           <Image
@@ -218,6 +280,66 @@ export default function Home() {
             oldPrice={table[3].oldPrice}
             image={table[3].image}
             id={table[3].id}
+          />
+        </div>
+        <div className="flex justify-center gap-12">
+          <ProductCard
+            name={mix__one[0].name}
+            price={mix__one[0].price}
+            oldPrice={mix__one[0].oldPrice}
+            image={mix__one[0].image}
+            id={mix__one[0].id}
+          />
+          <ProductCard
+            name={mix__one[1].name}
+            price={mix__one[1].price}
+            oldPrice={mix__one[1].oldPrice}
+            image={mix__one[1].image}
+            id={mix__one[1].id}
+          />
+          <ProductCard
+            name={mix__one[2].name}
+            price={mix__one[2].price}
+            oldPrice={mix__one[2].oldPrice}
+            image={mix__one[2].image}
+            id={mix__one[2].id}
+          />
+          <ProductCard
+            name={mix__one[3].name}
+            price={mix__one[3].price}
+            oldPrice={mix__one[3].oldPrice}
+            image={mix__one[3].image}
+            id={mix__one[3].id}
+          />
+        </div>
+        <div className="flex justify-center gap-12">
+          <ProductCard
+            name={mix__two[0].name}
+            price={mix__two[0].price}
+            oldPrice={mix__two[0].oldPrice}
+            image={mix__two[0].image}
+            id={mix__two[0].id}
+          />
+          <ProductCard
+            name={mix__two[1].name}
+            price={mix__two[1].price}
+            oldPrice={mix__two[1].oldPrice}
+            image={mix__two[1].image}
+            id={mix__two[1].id}
+          />
+          <ProductCard
+            name={mix__two[2].name}
+            price={mix__two[2].price}
+            oldPrice={mix__two[2].oldPrice}
+            image={mix__two[2].image}
+            id={mix__two[2].id}
+          />
+          <ProductCard
+            name={mix__two[3].name}
+            price={mix__two[3].price}
+            oldPrice={mix__two[3].oldPrice}
+            image={mix__two[3].image}
+            id={mix__two[3].id}
           />
         </div>
       </div>

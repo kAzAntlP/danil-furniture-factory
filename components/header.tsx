@@ -17,7 +17,7 @@ export default function header() {
       {/* Навигация */}
       <nav className="flex gap-5">
         <Link className="hover:opacity-60 transition-opacity" href="/">Главная</Link>
-        <Link className="hover:opacity-60 transition-opacity" href="#">Акции</Link>
+        <Link className="hover:opacity-60 transition-opacity" href="/stocks">Акции</Link>
         <Link className="hover:opacity-60 transition-opacity" href="/about">О нас</Link>
       </nav>
 
