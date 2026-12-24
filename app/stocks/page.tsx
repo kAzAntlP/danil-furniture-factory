@@ -124,7 +124,7 @@ const mix__two = [
   },
 ]
 
-export default function Stocks () {
+export default async function Stocks () {
     return (
         <div>
 
