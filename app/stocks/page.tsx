@@ -1,3 +1,4 @@
+import ProductCard from "@/components/ProductCard"
 
 const product = [
   {
@@ -124,10 +125,129 @@ const mix__two = [
   },
 ]
 
-export default async function Stocks () {
+export default function Stocks () {
     return (
-        <div>
-
+      <section className="max-w-[1440px] mx-auto w-full font-fill mb-10">
+        <div className="flex justify-center gap-12">
+          <ProductCard
+            name={product[0].name}
+            price={product[0].price}
+            oldPrice={product[0].oldPrice}
+            image={product[0].image}
+            id={product[0].id}
+          />
+          <ProductCard
+            name={product[1].name}
+            price={product[1].price}
+            oldPrice={product[1].oldPrice}
+            image={product[1].image}
+            id={product[1].id}
+          />
+          <ProductCard
+            name={product[2].name}
+            price={product[2].price}
+            oldPrice={product[2].oldPrice}
+            image={product[2].image}
+            id={product[2].id}
+          />
+          <ProductCard
+            name={product[3].name}
+            price={product[3].price}
+            oldPrice={product[3].oldPrice}
+            image={product[3].image}
+            id={product[3].id}
+          />
         </div>
+        <div className="flex justify-center gap-12">
+          <ProductCard
+            name={sofa[0].name}
+            price={sofa[0].price}
+            oldPrice={sofa[0].oldPrice}
+            image={sofa[0].image}
+            id={sofa[0].id}
+          />
+          <ProductCard
+            name={sofa[1].name}
+            price={sofa[1].price}
+            oldPrice={sofa[1].oldPrice}
+            image={sofa[1].image}
+            id={sofa[1].id}
+          />
+          <ProductCard
+            name={sofa[2].name}
+            price={sofa[2].price}
+            oldPrice={sofa[2].oldPrice}
+            image={sofa[2].image}
+            id={sofa[2].id}
+          />
+          <ProductCard
+            name={sofa[3].name}
+            price={sofa[3].price}
+            oldPrice={sofa[3].oldPrice}
+            image={sofa[3].image}
+            id={sofa[3].id}
+          />
+        </div>
+        <div className="flex justify-center gap-12">
+          <ProductCard
+            name={table[0].name}
+            price={table[0].price}
+            oldPrice={table[0].oldPrice}
+            image={table[0].image}
+            id={table[0].id}
+          />
+          <ProductCard
+            name={table[1].name}
+            price={table[1].price}
+            oldPrice={table[1].oldPrice}
+            image={table[1].image}
+            id={table[1].id}
+          />
+          <ProductCard
+            name={table[2].name}
+            price={table[2].price}
+            oldPrice={table[2].oldPrice}
+            image={table[2].image}
+            id={table[2].id}
+          />
+          <ProductCard
+            name={table[3].name}
+            price={table[3].price}
+            oldPrice={table[3].oldPrice}
+            image={table[3].image}
+            id={table[3].id}
+          />
+        </div>
+        <div className="flex justify-center gap-12">
+          <ProductCard
+            name={mix__two[0].name}
+            price={mix__two[0].price}
+            oldPrice={mix__two[0].oldPrice}
+            image={mix__two[0].image}
+            id={mix__two[0].id}
+          />
+          <ProductCard
+            name={mix__two[1].name}
+            price={mix__two[1].price}
+            oldPrice={mix__two[1].oldPrice}
+            image={mix__two[1].image}
+            id={mix__two[1].id}
+          />
+          <ProductCard
+            name={mix__two[2].name}
+            price={mix__two[2].price}
+            oldPrice={mix__two[2].oldPrice}
+            image={mix__two[2].image}
+            id={mix__two[2].id}
+          />
+          <ProductCard
+            name={mix__two[3].name}
+            price={mix__two[3].price}
+            oldPrice={mix__two[3].oldPrice}
+            image={mix__two[3].image}
+            id={mix__two[3].id}
+          />
+        </div>
+      </section>
     )
 }
