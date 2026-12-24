@@ -172,7 +172,7 @@ export default function Home() {
   return (
     <section className="max-w-[1440px] mx-auto w-full font-fill mb-10">
       <div className="bg-white w-full">
-        <div className="max-w-6xl mx-auto">
+        {/* <div className="max-w-6xl mx-auto">
           <Image
             src="/MainPage.jpeg"
             alt=""
@@ -180,7 +180,7 @@ export default function Home() {
             height={756}
             className="w-full rounded-xl "
           />
-        </div>
+        </div> */}
 
         {/* Карточки  */}
         <div className="flex justify-center gap-12">
