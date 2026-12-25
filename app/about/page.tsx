@@ -1,7 +1,7 @@
 
 export default function About () {
     return (
-        <div className="max-w-[1440] mx-auto font-fill">
+        <div className="max-w-[1440] mx-auto font-fredoka">
             <div className="flex gap-8 mb-5">
                 <div className="bg-[#FFF0DB] rounded-lg p-2">
                     <p className="text-xl">Точность до миллиметра</p>

@@ -12,7 +12,7 @@ type Props = {
 
 export default function ProductInfo ({name, description, card, price, oldPrice, image}: Props) {
     return (
-        <div className="bg-white flex max-w-[1440px] mx-auto w-full mt-10 font-fill mb-100">
+        <div className="bg-white flex max-w-[1440px] mx-auto w-full mt-10 font-fredoka mb-100">
             <div className="">
                 <Image
                     src={image}

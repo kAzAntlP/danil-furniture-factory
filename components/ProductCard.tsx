@@ -13,7 +13,7 @@ export default function ProductCard({ name, price, oldPrice, image, id }: Props)
     return (
         <div className="">
             <div className="bg-white mt-10">
-                <div className="mb-8">
+                <div className="mb-2">
                     <Image      
                         src={image}
                         alt="card"
@@ -24,7 +24,7 @@ export default function ProductCard({ name, price, oldPrice, image, id }: Props)
                 </div>
                 <div>
                     <p className="text-2xl">{price.toLocaleString('ru-RU')} ₽ <span className="text-xs text-[#696969] line-through">{oldPrice} ₽ </span> </p>
-                    <p>{name}</p>
+                    <p className="mb-2">{name}</p>
                     <div className="flex gap-5 items-center mb-2">
                         <Link href={`/product/${id}`} className="bg-[#F2720C] text-white rounded-lg pt-1 pl-4 pr-4 hover:opacity-70 transition-opacity">
                             <p>ПОДРОБНЕЕ</p>

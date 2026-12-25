@@ -1,5 +1,13 @@
-@import "tailwindcss";
+/* @import "tailwindcss";
 
 @theme {
     --font-fill: var(--font-fill);
+    --font-fredoka: var(--font-fredoka);
+} */
+
+@import "tailwindcss";
+
+@theme {
+    --font-fill: var(--font-fill), sans-serif;
+    --font-fredoka: var(--font-fredoka), sans-serif;
 }

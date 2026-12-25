@@ -127,7 +127,7 @@ const mix__two = [
 
 export default function Stocks () {
     return (
-      <section className="max-w-[1440px] mx-auto w-full font-fill mb-10">
+      <section className="max-w-[1440px] mx-auto w-full font-fredoka mb-10">
         <div className="flex justify-center gap-12">
           <ProductCard
             name={product[0].name}

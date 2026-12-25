@@ -170,7 +170,7 @@ const mix__two = [
 
 export default function Home() {
   return (
-    <section className="max-w-[1440px] mx-auto w-full font-fill mb-10">
+    <section className="max-w-[1440px] mx-auto w-full font-fredoka mb-10">
       <div className="bg-white w-full">
         {/* <div className="max-w-6xl mx-auto">
           <Image
